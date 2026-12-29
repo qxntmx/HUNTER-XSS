@@ -1,7 +1,7 @@
 # HUNTER-XSS
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-00FF9F.svg)](LICENSE)
-[![CI](https://github.com/chsxthwik/HUNTER-XSS/actions/workflows/ci.yml/badge.svg)](https://github.com/chsxthwik/HUNTER-XSS/actions/workflows/ci.yml)
+[![CI](https://github.com/qxntmx/HUNTER-XSS/actions/workflows/ci.yml/badge.svg)](https://github.com/qxntmx/HUNTER-XSS/actions/workflows/ci.yml)
 [![Shell](https://img.shields.io/badge/shell-bash-informational.svg)](Quantum-XSS/XSS.sh)
 
 XSS testing kit: a 2,600+ line payload list, an interactive
@@ -35,7 +35,7 @@ optional blind-XSS callback.
 ### Install
 
 ```bash
-git clone https://github.com/chsxthwik/HUNTER-XSS.git
+git clone https://github.com/qxntmx/HUNTER-XSS.git
 cd HUNTER-XSS/Quantum-XSS
 chmod +x XSS.sh
 ```
